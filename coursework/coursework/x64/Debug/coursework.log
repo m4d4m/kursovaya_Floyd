@@ -1,0 +1,8 @@
+﻿  file_operations.cpp
+E:\курсовая\coursework\file_operations.cpp(86,47): warning C4267: =: преобразование из "size_t" в "int"; возможна потеря данных
+E:\курсовая\coursework\file_operations.cpp(107,43): warning C4267: =: преобразование из "size_t" в "int"; возможна потеря данных
+  graph.cpp
+  main.cpp
+  menu.cpp
+  Создание кода...
+  coursework.vcxproj -> E:\курсовая\coursework\x64\Debug\coursework.exe
